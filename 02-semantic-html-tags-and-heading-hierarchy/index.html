@@ -16,6 +16,7 @@
   <body>
     <header>
       <p><a href="/">Site Logo</a></p>
+
       <nav aria-label="Primary Navigation">
         <ul>
           <li><a href="/">Home</a></li>
@@ -25,6 +26,75 @@
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <article>
+        <header>
+          <h1>How WordPress Works Under the Hood</h1>
+          <p>
+            By, <span>Sumit Vaghela</span> <strong>Published on:</strong>
+            <time datetime="2026-12-15">December 15, 2026</time>
+          </p>
+          <img
+            src="/assets/wordpress-banner.webp"
+            alt="Wordpress dashboard shows new features"
+            fetchpriority="high"
+            width="1200"
+            height="675"
+          />
+        </header>
+        <section>
+          <h2>How WordPress Processes a Request</h2>
+          <p>
+            When a visitor opens a WordPress URL, WordPress loads the core
+            files, connects to the database, and prepares the requested page. It
+            then runs the relevant PHP code and templates to generate the final
+            HTML response.
+          </p>
+          <h3>The WordPress Request Flow</h3>
+          <p>
+            WordPress starts in <code>wp-load.php</code>, initializes its core
+            settings, and determines what content matches the requested URL.
+          </p>
+          <h3>How the Page Is Generated</h3>
+          <h4>Template Selection</h4>
+          <p>
+            WordPress follows its template hierarchy to choose the most suitable
+            theme file for the requested page.
+          </p>
+          <h4>Hooks and Filters</h4>
+          <p>
+            Plugins and themes use hooks and filters to modify content and add
+            features while WordPress builds the page.
+          </p>
+        </section>
+        <section>
+          <h2>How WordPress Handles Data and Content</h2>
+          <h3>Database Management</h3>
+          <p>
+            WordPress stores posts, pages, settings, and user information in a
+            database and retrieves that information when a page is requested.
+          </p>
+          <h3>The Template System</h3>
+          <p>
+            Theme templates combine WordPress data with reusable HTML structures
+            to create consistent pages across the website.
+          </p>
+          <h3>Plugins and Customization</h3>
+          <p>
+            Plugins extend WordPress by adding features, changing output, and
+            responding to events through the platform's hooks and filters.
+          </p>
+        </section>
+        <footer>
+          <p>
+            Tags: <a href="/tag/wordpress">WordPress</a>,
+            <a href="/tag/html5">HTML5</a>
+          </p>
+        </footer>
+      </article>
+      <footer>
+        <p><small>© 2026 Site Logo. All rights reserved.</small></p>
+      </footer>
+    </main>
   </body>
 </html>
