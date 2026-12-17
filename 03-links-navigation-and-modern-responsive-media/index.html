@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>"WordPress Speed &amp; Performance Specialist</title>
+    <title>WordPress Speed &amp; Performance Specialist</title>
     <meta
       name="description"
       content="Improve WordPress speed and performance with expert optimization for faster loading, better Core Web Vitals, stronger SEO, and a smoother user experience."
     />
-    <link rel="canonical" href="https://username.com" />
+    <link rel="canonical" href="https://username.com/" />
   </head>
   <body>
     <a href="#main-content" class="skip-link screen-reader-text"
@@ -50,14 +50,17 @@
         <picture>
           <source
             media="(min-width: 1024px)"
-            srcset="/assets/hero-banner.avif"
-            sizes="image/avif"
+            srcset="/html5-practice-lab/assets/hero-banner.avif"
+            type="image/avif"
             width="800"
             height="450"
           />
-          <source srcset="/assets/hero-banner-two.webp" sizes="image/webp" />
+          <source
+            srcset="/html5-practice-lab/assets/hero-banner-two.webp"
+            type="image/webp"
+          />
           <img
-            src="/assets/hero-banner-main.jpg"
+            src="/html5-practice-lab/assets/hero-banner-main.jpg"
             alt="Electric-blue light flowing around a car"
             fetchpriority="high"
             width="800"
@@ -71,24 +74,46 @@
           Improve your website’s speed with practical WordPress optimization
           tailored to your setup and goals.
         </p>
-        <div class="cite-services">
-          <h3>Speed Optimization</h3>
-          <p>
-            Reduce load times with targeted WordPress performance improvements.
-          </p>
-          <a href="/contact/">Contact me</a>
-          <h3>Core Web Vitals</h3>
-          <p>
-            Improve page stability, responsiveness, and visual loading
-            experience.
-          </p>
-          <a href="/contact/">Contact me</a>
-          <h3>Performance Monitoring</h3>
-          <p>
-            Track website performance over time and identify opportunities for
-            ongoing improvement.
-          </p>
-          <a href="/contact/">Contact me</a>
+        <div class="site-services">
+          <article class="service-card">
+            <h3>Speed Optimization</h3>
+            <p>
+              Reduce load times with targeted WordPress performance
+              improvements.
+            </p>
+            <a href="/contact/"
+              >Contact me
+              <span class="screen-reader-text"
+                >about Speed Optimization Services</span
+              ></a
+            >
+          </article>
+          <article class="service-card">
+            <h3>Core Web Vitals</h3>
+            <p>
+              Improve page stability, responsiveness, and visual loading
+              experience.
+            </p>
+            <a href="/contact/"
+              >Contact me
+              <span class="screen-reader-text"
+                >about Speed Optimization Services</span
+              ></a
+            >
+          </article>
+          <article class="service-card">
+            <h3>Performance Monitoring</h3>
+            <p>
+              Track website performance over time and identify opportunities for
+              ongoing improvement.
+            </p>
+            <a href="/contact/"
+              >Contact me
+              <span class="screen-reader-text"
+                >about Speed Optimization Services</span
+              ></a
+            >
+          </article>
         </div>
       </section>
       <section id="case-study">
@@ -99,7 +124,7 @@
         </p>
         <figure>
           <img
-            src="/assets/before-after-case-study.jpg"
+            src="/html5-practice-lab/assets/before-after-case-study.jpg"
             alt="WordPress speed test results before and after optimization"
             loading="lazy"
             decoding="async"
@@ -107,22 +132,21 @@
             height="450"
           />
           <figcaption>
-            <p>
-              Before-and-after WordPress speed test results showing improved
-              performance after optimization.
-            </p>
+            Before-and-after WordPress speed test results showing improved
+            performance after optimization.
           </figcaption>
         </figure>
-        <a href="https:imagestore.xyz" target="_blank" rel="noopener noreferrer"
-          >Check Image Score</a
+        <a href="https://example.com" target="_blank" rel="noopener noreferrer"
+          >Check Score</a
         >
       </section>
       <section id="video-guide">
         <h2>Practical Video Guide</h2>
         <video
-          src="/assets/how-i-optimize-video-short-video.mp4"
+          src="/html5-practice-lab/assets/how-i-optimize-video-short-video.mp4"
           controls
-          poster="/assets/video-optimize.jpg"
+          preload="metadata"
+          poster="/html5-practice-lab/assets/video-optimize.jpg"
           width="500"
           height="281"
           playsinline
@@ -138,6 +162,62 @@
           allowfullscreen
         ></iframe>
       </section>
+      <section id="resources">
+        <h2>Free Resources &amp; Recommended Tools</h2>
+        <p>
+          Use the
+          <a
+            href="/html5-practice-lab/assets/WordPress-Speed-Checklist.pdf"
+            download
+            ><strong>WordPress Speed Checklist (PDF)</strong></a
+          >
+          to review your website step by step. It covers important areas such as
+          image optimization, caching, code cleanup, and Core Web Vitals.
+          Following the checklist can help you create a faster, more reliable
+          WordPress experience.
+        </p>
+        <h3>Useful Hosting, Plugins and Tools</h3>
+        <dl>
+          <dt>Hostinger</dt>
+          <dd>
+            <a
+              href="https://www.hostinger.com/"
+              target="_blank"
+              rel="sponsored noopener"
+              >Hostinger</a
+            >
+            is a reliable hosting option for WordPress, with plans that include
+            legal and properly licensed software. Always review the hosting
+            terms, service limits, and security policies before using it for a
+            personal or commercial website.
+          </dd>
+
+          <dt>Speed Optimizer Plugin</dt>
+          <dd>
+            <a
+              href="https://example.com/"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              >Speed Optimizer Plugin</a
+            >
+            is a useful WordPress performance plugin for improving loading
+            speed, optimizing assets, and maintaining Core Web Vitals. Compare
+            its features with your site's needs, and review the available plans,
+            configuration options, and compatibility requirements before
+            installing it on a personal or commercial website.
+          </dd>
+        </dl>
+      </section>
     </main>
+    <footer>
+      <p><small>&copy; WP Sumit. All rights reserved.</small></p>
+      <address class="footer-contact">
+        <strong>Email:</strong>
+        <a href="mailto:support@example.com">support@example.com</a><br />
+        <strong>Mobile:</strong>
+        <a href="tel:+912233445566">+91 22334 45566</a><br />
+        <strong>Location:</strong> Gujarat, India
+      </address>
+    </footer>
   </body>
 </html>
