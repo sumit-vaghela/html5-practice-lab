@@ -10,5 +10,28 @@
     />
     <link rel="canonical" href="https://username.com" />
   </head>
-  <body></body>
+  <body>
+    <a href="#main-content" class="skip-link screen-reader-text"
+      >Skip to main</a
+    >
+    <header>
+      <p><a href="/">WP Sumit</a></p>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="/" aria-current="page">Home</a></li>
+          <li><a href="/about/">About</a></li>
+          <li>
+            <a href="#services-section">Services</a>
+            <ul>
+              <li><a href="#case-study">Case Study</a></li>
+              <li><a href="#video-guide">Video Guide</a></li>
+              <li><a href="#resources">Resources</a></li>
+            </ul>
+          </li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main-content" tabindex="-1"></main>
+  </body>
 </html>
