@@ -159,6 +159,179 @@
           </dialog>
         </div>
       </section>
+      <section class="form-section">
+        <form
+          action="/submit-audit/"
+          method="post"
+          enctype="multipart/form-data"
+        >
+          <fieldset>
+            <legend>Client Contact Information</legend>
+            <p>
+              <label for="full-name">Full Name:</label>
+              <input
+                type="text"
+                id="full-name"
+                name="client_name"
+                placeholder="Sumit Vaghela"
+                autocomplete="name"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="client-email">Email:</label>
+              <input
+                type="email"
+                id="client-email"
+                name="client_email"
+                placeholder="hello@example.com"
+                autocomplete="email"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="web-url">Website URL:</label>
+              <input
+                type="url"
+                id="web-url"
+                name="web_url"
+                placeholder="https://example.com/"
+                autocomplete="url"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="mobile-no">Mobile Number:</label>
+              <input
+                type="tel"
+                id="mobile-no"
+                name="mobile_number"
+                placeholder="+91 98765 43210"
+                autocomplete="tel"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="pin-code">Postal Code:</label>
+              <input
+                type="text"
+                inputmode="numeric"
+                id="pin-code"
+                autocomplete="postal-code"
+              />
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>Website &amp; Hosting Environment</legend>
+            <p>
+              <label for="hosting-provider">Current Hosting Provider</label>
+              <select name="hosting_provider" id="hosting-provider">
+                <option value="">Select an Option</option>
+                <option value="hostinger">Hostinger</option>
+                <option value="bluehost">Bluehost</option>
+                <option value="cloudways">Cloudways</option>
+                <option value="not-sure">Not Sure</option>
+              </select>
+            </p>
+            <label>Primary Website Type</label>
+            <p>
+              <input
+                type="radio"
+                id="business-port"
+                name="website-type"
+                value="business"
+                required
+              />
+              <label for="business-port">Business Portfolio</label>
+            </p>
+            <p>
+              <input type="radio" id="blog" name="website-type" value="blog" />
+              <label for="blog">Blog</label>
+            </p>
+            <p>
+              <input
+                type="radio"
+                name="website-type"
+                id="woocommerce"
+                value="e-commerce"
+              />
+              <label for="woocommerce">WooCommerce Online Store</label>
+            </p>
+            <p>
+              <label for="pages">Approximate Number of Pages</label>
+              <input
+                type="number"
+                name="pages_number"
+                id="pages"
+                min="1"
+                max="500"
+                default="10"
+              />
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>Areas Needing Attention &amp; Launch Timeline</legend>
+            <label> Select Services Needed (Choose all that apply)</label>
+            <p>
+              <input
+                type="checkbox"
+                name="services"
+                id="speed-optimization"
+                value="grow-speed"
+                required
+              />
+              <label for="speed-optimization"
+                >Speed &amp; Core Web Vitals Optimization</label
+              >
+            </p>
+            <p>
+              <input
+                type="checkbox"
+                id="seo"
+                name="services"
+                value="rankmath-seo"
+              />
+              <label for="seo">On-Page Rank Math SEO Setup</label>
+            </p>
+            <p>
+              <input
+                type="checkbox"
+                id="layout-fix"
+                name="services"
+                value="fix-broken-layout"
+              />
+              <label for="layout-fix"
+                >Broken Layout / Mobile Responsive Fix</label
+              >
+            </p>
+          </fieldset>
+          <p>
+            <label for="message">Additional Notes or Specific Errors</label>
+            <textarea
+              name="message_notes"
+              id="message"
+              rows="4"
+              placeholder="Describe any plugin conflicts, slow pages or specific goals..."
+            ></textarea>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="newsletter"
+              name="news_letter"
+              value="newsletter"
+            />
+            <label for="newsletter"
+              >I agree to receive my website audit report via email.</label
+            >
+          </p>
+          <button type="submit">Submit</button>
+        </form>
+      </section>
     </main>
   </body>
 </html>
