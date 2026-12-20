@@ -63,7 +63,7 @@
         <div class="description-list">
           <h3>Core WordPress Technical Terms</h3>
           <dl>
-            <dt>Core WEb Vitals</dt>
+            <dt>Core Web Vitals</dt>
             <dd>
               Google performance metrics that measure page loading speed,
               interactivity, and visual stability.
@@ -78,7 +78,7 @@
             <dt>Database Overhead</dt>
             <dd>
               Temporary or fragmented data left behind by post revisions and
-              deleted plugins that shows down database queries.
+              deleted plugins that slows down database queries.
             </dd>
           </dl>
         </div>
@@ -87,7 +87,7 @@
         <h2>WordPress Maintenance Plan Comparison</h2>
         <table>
           <caption>
-            WordPress Care & Maintenance Plans Comparison (2026)
+            WordPress Care &amp; Maintenance Plans Comparison (2026)
           </caption>
           <thead>
             <tr>
@@ -100,7 +100,7 @@
           <tbody>
             <tr>
               <th scope="row">Basic Care</th>
-              <td>Weekly Could Backup</td>
+              <td>Weekly Cloud Backup</td>
               <td>Basic Image Compression</td>
               <td>1,499</td>
             </tr>
@@ -118,16 +118,19 @@
             </tr>
           </tbody>
           <tbody>
-            <th scope="row">Premium</th>
-            <td colspan="2">
-              🏆 Most Popular — Best-in-class protection, priority support, and
-              maximum speed for serious growth. 7,999
-            </td>
+            <tr>
+              <th scope="row">Premium</th>
+              <td colspan="2">
+                Most Popular — Best-in-class protection, priority support, and
+                maximum speed for serious growth.
+              </td>
+              <td>7,999</td>
+            </tr>
           </tbody>
         </table>
       </section>
       <section class="modern-interactive">
-        <h2>Interactive Client Resources & Quick Help</h2>
+        <h2>Interactive Client Resources &amp; Quick Help</h2>
         <div class="popover-content">
           <h3>Quick Hosting Tip</h3>
           <button
@@ -147,6 +150,7 @@
         </div>
         <div class="dialog-section">
           <h3>Emergency Malware Recovery Info</h3>
+
           <dialog open>
             <h3>24-Hour Hacked Site Cleanup Guarantee</h3>
             <p>
@@ -156,15 +160,15 @@
               database, clean infected core files, and restore safe access
               within 24 hours.
             </p>
+            <form method="dialog">
+              <button type="submit">Close</button>
+            </form>
           </dialog>
         </div>
       </section>
       <section class="form-section">
-        <form
-          action="/submit-audit/"
-          method="post"
-          enctype="multipart/form-data"
-        >
+        <h2>Request a Website Security Audit</h2>
+        <form action="/submit-audit/" method="post">
           <fieldset>
             <legend>Client Contact Information</legend>
             <p>
@@ -219,6 +223,7 @@
               <label for="pin-code">Postal Code:</label>
               <input
                 type="text"
+                name="postal_code"
                 inputmode="numeric"
                 id="pin-code"
                 autocomplete="postal-code"
@@ -237,12 +242,12 @@
                 <option value="not-sure">Not Sure</option>
               </select>
             </p>
-            <label>Primary Website Type</label>
+            <p>Primary Website Type</p>
             <p>
               <input
                 type="radio"
                 id="business-port"
-                name="website-type"
+                name="website_type"
                 value="business"
                 required
               />
@@ -255,7 +260,7 @@
             <p>
               <input
                 type="radio"
-                name="website-type"
+                name="website_type"
                 id="woocommerce"
                 value="e-commerce"
               />
@@ -269,20 +274,18 @@
                 id="pages"
                 min="1"
                 max="500"
-                default="10"
               />
             </p>
           </fieldset>
           <fieldset>
-            <legend>Areas Needing Attention &amp; Launch Timeline</legend>
-            <label> Select Services Needed (Choose all that apply)</label>
+            <legend>Areas Needing Attention</legend>
+            <p>Select Services Needed (Choose all that apply)</p>
             <p>
               <input
                 type="checkbox"
                 name="services"
                 id="speed-optimization"
                 value="grow-speed"
-                required
               />
               <label for="speed-optimization"
                 >Speed &amp; Core Web Vitals Optimization</label
@@ -321,11 +324,11 @@
           <p>
             <input
               type="checkbox"
-              id="newsletter"
-              name="news_letter"
-              value="newsletter"
+              id="receive-report"
+              value="receive-report"
+              name="receive_report"
             />
-            <label for="newsletter"
+            <label for="receive-report"
               >I agree to receive my website audit report via email.</label
             >
           </p>
@@ -333,5 +336,8 @@
         </form>
       </section>
     </main>
+    <footer>
+      <p><small>&copy; 2026 Website Audit. All rights reserved.</small></p>
+    </footer>
   </body>
 </html>
